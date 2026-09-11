@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verba</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Verba</h1>
+        <p>Understand your words.</p>
+    </header>
+
+    <main>
+        <section class="editor">
+            <h2>Analyze your text</h2>
+
+            <textarea id="textInput" placeholder="Paste your text here..."></textarea>
+
+            <button id="analyzeBtn">Analyze Text</button>
+        </section>
+
+        <section class="results">
+            <h2>Text Overview</h2>
+
+            <div class="stats">
+                <div>
+                    <span id="wordCount">0</span>
+                    <p>Words</p>
+                </div>
+
+                <div>
+                    <span id="characterCount">0</span>
+                    <p>Characters</p>
+                </div>
+
+                <div>
+                    <span id="sentenceCount">0</span>
+                    <p>Sentences</p>
+                </div>
+
+                <div>
+                    <span id="readingTime">0 min</span>
+                    <p>Reading Time</p>
+                </div>
+            </div>
+
+            <div class="readability">
+                <h2>Readability</h2>
+                <p id="readabilityScore">0</p>
+                <span id="readabilityLevel">-</span>
+            </div>
+
+            <div class="frequency">
+                <h2>Most Used Words</h2>
+                <div id="wordFrequency"></div>
+            </div>
+
+            <div class="complex">
+                <h2>Complex Sentences</h2>
+                <p id="complexCount">0 complex sentences</p>
+                <div id="complexSentences"></div>
+            </div>
+
+            <div class="text-analysis">
+                <h2>Text Analysis</h2>
+                <div id="highlightedText"></div>
+                <div id="insight"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
