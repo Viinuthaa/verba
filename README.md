@@ -1,63 +1,34 @@
+
 # Verba
 
-### Understand your words.
+Verba is a lightweight, browser-based text analysis tool that helps you understand the structure and readability of your writing.
 
-Verba is a browser-based text analysis tool that helps users understand the structure and readability of their writing.
+Paste your text into Verba to get insights into its length, reading time, readability, frequently used words, and sentences that may need simplifying.
 
 ## Features
 
-- Word count
-- Character count
-- Sentence count
+- Word, character, and sentence count
 - Estimated reading time
 - Flesch Reading Ease score
 - Estimated syllable count
-- Most frequently used words
-- Complex sentence detection
-- Highlighting of long sentences
-- Interactive readability insights
-- Removes citation markers from copied text
-
-## Tech Stack
-
-- HTML
-- CSS
-- JavaScript
-- DOM Manipulation
-- Regular Expressions
+- Top 10 most frequently used words
+- Long and complex sentence detection
+- Interactive sentence highlighting
+- Readability insights for flagged sentences
+- Citation marker removal
 
 ## How It Works
 
-Paste your text into Verba and click **Analyze Text**.
+1. Paste or type your text into the editor.
+2. Click **Analyze Text**.
+3. View your text statistics and readability score.
+4. Explore frequently used words and detected complex sentences.
+5. Click highlighted sentences to understand why they may be difficult to read.
 
-The application processes the text directly in the browser and generates statistics and readability insights without requiring a backend.
+## Readability Calculation
 
-## Project Structure
+Verba uses the Flesch Reading Ease formula:
 
 ```text
-verba/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
-
-## Running the Project
-
-No installation is required.
-
-Open `index.html` in a browser, enter some text, and click **Analyze Text**.
-
-## Future Improvements
-
-- Better syllable detection
-- More readability metrics
-- Complex word detection
-- Improved sentence analysis
-- Text highlighting for different readability issues
-- Export analysis results
-- More detailed writing insights
-
-## Author
-
-**Vinuthashree M**
+206.835 - 1.015 × (words / sentences)
+          - 84.6 × (syllables / words)
